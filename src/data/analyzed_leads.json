@@ -1,0 +1,836 @@
+[
+  {
+    "phone": "12345670001",
+    "name": "John Doe",
+    "email": "johndoe1@example.com",
+    "locations": [
+      "Los Angeles"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "1",
+        "property_type": "sale",
+        "budget": 300000,
+        "location": "Los Angeles",
+        "preferred_property_type": "house",
+        "contact_date": "2024-01-05"
+      },
+      {
+        "lead_id": "3",
+        "property_type": "rental",
+        "budget": 1200,
+        "location": "Los Angeles",
+        "preferred_property_type": "apartment",
+        "contact_date": "2024-02-01"
+      }
+    ]
+  },
+  {
+    "phone": "12345670002",
+    "name": "Jane Smith",
+    "email": "janesmith2@example.com",
+    "locations": [
+      "San Francisco"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "2",
+        "property_type": "rental",
+        "budget": 1500,
+        "location": "San Francisco",
+        "preferred_property_type": "apartment",
+        "contact_date": "2024-01-06"
+      },
+      {
+        "lead_id": "6",
+        "property_type": "sale",
+        "budget": 280000,
+        "location": "San Francisco",
+        "preferred_property_type": "house",
+        "contact_date": "2024-02-10"
+      }
+    ]
+  },
+  {
+    "phone": "12345670003",
+    "name": "Alice Johnson",
+    "email": "alicejohnson3@example.com",
+    "locations": [
+      "New York"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "4",
+        "property_type": "sale",
+        "budget": 500000,
+        "location": "New York",
+        "preferred_property_type": "condo",
+        "contact_date": "2024-01-07"
+      },
+      {
+        "lead_id": "9",
+        "property_type": "rental",
+        "budget": 2500,
+        "location": "New York",
+        "preferred_property_type": "apartment",
+        "contact_date": "2024-02-15"
+      }
+    ]
+  },
+  {
+    "phone": "12345670004",
+    "name": "Charlie Davis",
+    "email": "charliedavis5@example.com",
+    "locations": [
+      "Miami"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "5",
+        "property_type": "sale",
+        "budget": 250000,
+        "location": "Miami",
+        "preferred_property_type": "townhouse",
+        "contact_date": "2024-01-09"
+      }
+    ]
+  },
+  {
+    "phone": "12345670005",
+    "name": "Bob Brown",
+    "email": "bobbrown7@example.com",
+    "locations": [
+      "Chicago"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "7",
+        "property_type": "rental",
+        "budget": 1200,
+        "location": "Chicago",
+        "preferred_property_type": "apartment",
+        "contact_date": "2024-01-08"
+      }
+    ]
+  },
+  {
+    "phone": "12345670006",
+    "name": "Diane Garcia",
+    "email": "dianegarcia8@example.com",
+    "locations": [
+      "Austin"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "8",
+        "property_type": "rental",
+        "budget": 2200,
+        "location": "Austin",
+        "preferred_property_type": "house",
+        "contact_date": "2024-01-10"
+      }
+    ]
+  },
+  {
+    "phone": "12345670009",
+    "name": "George Wilson",
+    "email": "georgewilson10@example.com",
+    "locations": [
+      "Seattle"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "10",
+        "property_type": "sale",
+        "budget": 600000,
+        "location": "Seattle",
+        "preferred_property_type": "apartment",
+        "contact_date": "2024-01-13"
+      }
+    ]
+  },
+  {
+    "phone": "12345670011",
+    "name": "Ivy Scott",
+    "email": "ivyscott11@example.com",
+    "locations": [
+      "Los Angeles"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "11",
+        "property_type": "rental",
+        "budget": 1800,
+        "location": "Los Angeles",
+        "preferred_property_type": "condo",
+        "contact_date": "2024-01-15"
+      }
+    ]
+  },
+  {
+    "phone": "12345670012",
+    "name": "Jack Taylor",
+    "email": "jacktaylor12@example.com",
+    "locations": [
+      "San Diego"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "12",
+        "property_type": "sale",
+        "budget": 750000,
+        "location": "San Diego",
+        "preferred_property_type": "house",
+        "contact_date": "2024-01-16"
+      }
+    ]
+  },
+  {
+    "phone": "12345670013",
+    "name": "Laura White",
+    "email": "laurawhite13@example.com",
+    "locations": [
+      "Chicago"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "13",
+        "property_type": "rental",
+        "budget": 1700,
+        "location": "Chicago",
+        "preferred_property_type": "apartment",
+        "contact_date": "2024-01-17"
+      }
+    ]
+  },
+  {
+    "phone": "12345670014",
+    "name": "Mike Green",
+    "email": "mikegreen14@example.com",
+    "locations": [
+      "Houston"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "14",
+        "property_type": "sale",
+        "budget": 450000,
+        "location": "Houston",
+        "preferred_property_type": "townhouse",
+        "contact_date": "2024-01-18"
+      }
+    ]
+  },
+  {
+    "phone": "12345670015",
+    "name": "Nina Adams",
+    "email": "ninaadams15@example.com",
+    "locations": [
+      "Austin"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "15",
+        "property_type": "rental",
+        "budget": 1600,
+        "location": "Austin",
+        "preferred_property_type": "apartment",
+        "contact_date": "2024-01-19"
+      }
+    ]
+  },
+  {
+    "phone": "12345670016",
+    "name": "Oscar Bennett",
+    "email": "oscarbennett16@example.com",
+    "locations": [
+      "Phoenix"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "16",
+        "property_type": "sale",
+        "budget": 550000,
+        "location": "Phoenix",
+        "preferred_property_type": "house",
+        "contact_date": "2024-01-20"
+      }
+    ]
+  },
+  {
+    "phone": "12345670017",
+    "name": "Pauline Harris",
+    "email": "paulineharris17@example.com",
+    "locations": [
+      "Dallas"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "17",
+        "property_type": "rental",
+        "budget": 2000,
+        "location": "Dallas",
+        "preferred_property_type": "condo",
+        "contact_date": "2024-01-21"
+      }
+    ]
+  },
+  {
+    "phone": "12345670018",
+    "name": "Quinn Fisher",
+    "email": "quinnfisher18@example.com",
+    "locations": [
+      "Orlando"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "18",
+        "property_type": "sale",
+        "budget": 320000,
+        "location": "Orlando",
+        "preferred_property_type": "townhouse",
+        "contact_date": "2024-01-22"
+      }
+    ]
+  },
+  {
+    "phone": "12345670019",
+    "name": "Rachel King",
+    "email": "rachelking19@example.com",
+    "locations": [
+      "Las Vegas"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "19",
+        "property_type": "rental",
+        "budget": 1300,
+        "location": "Las Vegas",
+        "preferred_property_type": "apartment",
+        "contact_date": "2024-01-23"
+      }
+    ]
+  },
+  {
+    "phone": "12345670020",
+    "name": "Sammy Young",
+    "email": "sammyyoung20@example.com",
+    "locations": [
+      "Seattle"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "20",
+        "property_type": "sale",
+        "budget": 620000,
+        "location": "Seattle",
+        "preferred_property_type": "house",
+        "contact_date": "2024-01-24"
+      }
+    ]
+  },
+  {
+    "phone": "12345670021",
+    "name": "Timothy Brooks",
+    "email": "timothybrooks21@example.com",
+    "locations": [
+      "Atlanta"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "21",
+        "property_type": "sale",
+        "budget": 410000,
+        "location": "Atlanta",
+        "preferred_property_type": "house",
+        "contact_date": "2024-01-25"
+      }
+    ]
+  },
+  {
+    "phone": "12345670022",
+    "name": "Ursula Knight",
+    "email": "ursulaknight22@example.com",
+    "locations": [
+      "Boston"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "22",
+        "property_type": "rental",
+        "budget": 2000,
+        "location": "Boston",
+        "preferred_property_type": "apartment",
+        "contact_date": "2024-01-26"
+      }
+    ]
+  },
+  {
+    "phone": "12345670023",
+    "name": "Victor Perez",
+    "email": "victorperez23@example.com",
+    "locations": [
+      "San Francisco"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "23",
+        "property_type": "sale",
+        "budget": 700000,
+        "location": "San Francisco",
+        "preferred_property_type": "condo",
+        "contact_date": "2024-01-27"
+      }
+    ]
+  },
+  {
+    "phone": "12345670024",
+    "name": "Wendy Thompson",
+    "email": "wendythompson24@example.com",
+    "locations": [
+      "Miami"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "24",
+        "property_type": "rental",
+        "budget": 1400,
+        "location": "Miami",
+        "preferred_property_type": "apartment",
+        "contact_date": "2024-01-28"
+      }
+    ]
+  },
+  {
+    "phone": "12345670025",
+    "name": "Xavier Morgan",
+    "email": "xaviermorgan25@example.com",
+    "locations": [
+      "Phoenix"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "25",
+        "property_type": "sale",
+        "budget": 350000,
+        "location": "Phoenix",
+        "preferred_property_type": "townhouse",
+        "contact_date": "2024-01-29"
+      }
+    ]
+  },
+  {
+    "phone": "12345670026",
+    "name": "Yara Reed",
+    "email": "yarareed26@example.com",
+    "locations": [
+      "Denver"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "26",
+        "property_type": "rental",
+        "budget": 1600,
+        "location": "Denver",
+        "preferred_property_type": "apartment",
+        "contact_date": "2024-01-30"
+      }
+    ]
+  },
+  {
+    "phone": "12345670027",
+    "name": "Zoe Campbell",
+    "email": "zoecampbell27@example.com",
+    "locations": [
+      "Orlando"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "27",
+        "property_type": "sale",
+        "budget": 480000,
+        "location": "Orlando",
+        "preferred_property_type": "house",
+        "contact_date": "2024-01-31"
+      }
+    ]
+  },
+  {
+    "phone": "12345670028",
+    "name": "Aaron Fisher",
+    "email": "aaronfisher28@example.com",
+    "locations": [
+      "Los Angeles"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "28",
+        "property_type": "rental",
+        "budget": 2300,
+        "location": "Los Angeles",
+        "preferred_property_type": "condo",
+        "contact_date": "2024-02-01"
+      }
+    ]
+  },
+  {
+    "phone": "12345670029",
+    "name": "Bella Simmons",
+    "email": "bellasimmons29@example.com",
+    "locations": [
+      "Austin"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "29",
+        "property_type": "sale",
+        "budget": 320000,
+        "location": "Austin",
+        "preferred_property_type": "townhouse",
+        "contact_date": "2024-02-02"
+      }
+    ]
+  },
+  {
+    "phone": "12345670030",
+    "name": "Carlos Romero",
+    "email": "carlosromero30@example.com",
+    "locations": [
+      "New York"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "30",
+        "property_type": "rental",
+        "budget": 1900,
+        "location": "New York",
+        "preferred_property_type": "apartment",
+        "contact_date": "2024-02-03"
+      }
+    ]
+  },
+  {
+    "phone": "12345670031",
+    "name": "Dana Clarke",
+    "email": "danaclarke31@example.com",
+    "locations": [
+      "Dallas"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "31",
+        "property_type": "sale",
+        "budget": 400000,
+        "location": "Dallas",
+        "preferred_property_type": "house",
+        "contact_date": "2024-02-04"
+      }
+    ]
+  },
+  {
+    "phone": "12345670032",
+    "name": "Evan Stewart",
+    "email": "evanstewart32@example.com",
+    "locations": [
+      "San Diego"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "32",
+        "property_type": "rental",
+        "budget": 2200,
+        "location": "San Diego",
+        "preferred_property_type": "apartment",
+        "contact_date": "2024-02-05"
+      }
+    ]
+  },
+  {
+    "phone": "12345670033",
+    "name": "Fiona Hill",
+    "email": "fionahill33@example.com",
+    "locations": [
+      "Nashville"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "33",
+        "property_type": "sale",
+        "budget": 275000,
+        "location": "Nashville",
+        "preferred_property_type": "condo",
+        "contact_date": "2024-02-06"
+      }
+    ]
+  },
+  {
+    "phone": "12345670034",
+    "name": "Gary Baker",
+    "email": "garybaker34@example.com",
+    "locations": [
+      "Indianapolis"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "34",
+        "property_type": "rental",
+        "budget": 1500,
+        "location": "Indianapolis",
+        "preferred_property_type": "apartment",
+        "contact_date": "2024-02-07"
+      }
+    ]
+  },
+  {
+    "phone": "12345670035",
+    "name": "Hannah Lee",
+    "email": "hannahlee35@example.com",
+    "locations": [
+      "Seattle"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "35",
+        "property_type": "sale",
+        "budget": 550000,
+        "location": "Seattle",
+        "preferred_property_type": "house",
+        "contact_date": "2024-02-08"
+      }
+    ]
+  },
+  {
+    "phone": "12345670036",
+    "name": "Isaac Wilson",
+    "email": "isaacwilson36@example.com",
+    "locations": [
+      "Denver"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "36",
+        "property_type": "rental",
+        "budget": 1800,
+        "location": "Denver",
+        "preferred_property_type": "condo",
+        "contact_date": "2024-02-09"
+      }
+    ]
+  },
+  {
+    "phone": "12345670037",
+    "name": "Julia Rogers",
+    "email": "juliarogers37@example.com",
+    "locations": [
+      "Orlando"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "37",
+        "property_type": "sale",
+        "budget": 300000,
+        "location": "Orlando",
+        "preferred_property_type": "townhouse",
+        "contact_date": "2024-02-10"
+      }
+    ]
+  },
+  {
+    "phone": "12345670038",
+    "name": "Kyle Martinez",
+    "email": "kylemartinez38@example.com",
+    "locations": [
+      "San Jose"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "38",
+        "property_type": "rental",
+        "budget": 2500,
+        "location": "San Jose",
+        "preferred_property_type": "house",
+        "contact_date": "2024-02-11"
+      }
+    ]
+  },
+  {
+    "phone": "12345670039",
+    "name": "Lily Evans",
+    "email": "lilyevans39@example.com",
+    "locations": [
+      "Miami"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "39",
+        "property_type": "sale",
+        "budget": 470000,
+        "location": "Miami",
+        "preferred_property_type": "condo",
+        "contact_date": "2024-02-12"
+      }
+    ]
+  },
+  {
+    "phone": "12345670040",
+    "name": "Matt Thomas",
+    "email": "mattthomas40@example.com",
+    "locations": [
+      "Philadelphia"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "40",
+        "property_type": "rental",
+        "budget": 1300,
+        "location": "Philadelphia",
+        "preferred_property_type": "apartment",
+        "contact_date": "2024-02-13"
+      }
+    ]
+  },
+  {
+    "phone": "12345670041",
+    "name": "Nina Hernandez",
+    "email": "ninahernandez41@example.com",
+    "locations": [
+      "Charlotte"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "41",
+        "property_type": "sale",
+        "budget": 600000,
+        "location": "Charlotte",
+        "preferred_property_type": "house",
+        "contact_date": "2024-02-14"
+      }
+    ]
+  },
+  {
+    "phone": "12345670042",
+    "name": "Oliver Bennett",
+    "email": "oliverbennett42@example.com",
+    "locations": [
+      "Kansas City"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "42",
+        "property_type": "rental",
+        "budget": 1400,
+        "location": "Kansas City",
+        "preferred_property_type": "apartment",
+        "contact_date": "2024-02-15"
+      }
+    ]
+  },
+  {
+    "phone": "12345670043",
+    "name": "Paula Davis",
+    "email": "pauladavis43@example.com",
+    "locations": [
+      "Baltimore"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "43",
+        "property_type": "sale",
+        "budget": 290000,
+        "location": "Baltimore",
+        "preferred_property_type": "townhouse",
+        "contact_date": "2024-02-16"
+      }
+    ]
+  },
+  {
+    "phone": "12345670044",
+    "name": "Quincy Carter",
+    "email": "quincycarter44@example.com",
+    "locations": [
+      "Sacramento"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "44",
+        "property_type": "rental",
+        "budget": 2100,
+        "location": "Sacramento",
+        "preferred_property_type": "house",
+        "contact_date": "2024-02-17"
+      }
+    ]
+  },
+  {
+    "phone": "12345670045",
+    "name": "Rebecca Johnson",
+    "email": "rebeccajohnson45@example.com",
+    "locations": [
+      "Salt Lake City"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "45",
+        "property_type": "sale",
+        "budget": 320000,
+        "location": "Salt Lake City",
+        "preferred_property_type": "condo",
+        "contact_date": "2024-02-18"
+      }
+    ]
+  },
+  {
+    "phone": "12345670046",
+    "name": "Steve Young",
+    "email": "steveyoung46@example.com",
+    "locations": [
+      "Portland"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "46",
+        "property_type": "rental",
+        "budget": 1750,
+        "location": "Portland",
+        "preferred_property_type": "apartment",
+        "contact_date": "2024-02-19"
+      }
+    ]
+  },
+  {
+    "phone": "12345670047",
+    "name": "Tina King",
+    "email": "tinaking47@example.com",
+    "locations": [
+      "San Antonio"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "47",
+        "property_type": "sale",
+        "budget": 530000,
+        "location": "San Antonio",
+        "preferred_property_type": "house",
+        "contact_date": "2024-02-20"
+      }
+    ]
+  },
+  {
+    "phone": "12345670048",
+    "name": "Ulysses Wright",
+    "email": "ulysseswright48@example.com",
+    "locations": [
+      "Las Vegas"
+    ],
+    "inquiries": [
+      {
+        "lead_id": "48",
+        "property_type": "rental",
+        "budget": 2300,
+        "location": "Las Vegas",
+        "preferred_property_type": "house",
+        "contact_date": "2024-02-21"
+      }
+    ]
+  }
+]

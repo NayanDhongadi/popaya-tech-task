@@ -1,37 +1,48 @@
-# Real Estate Lead Profiling and Management System Backend Task
+# Real Estate Lead Profiling & Management System
 
-> The goal is to design a lead profiling application for real estate rental and sale management. It should import, clean, and analyze lead data from multiple sources, helping agents and managers gain insights into lead preferences, engagement levels, and potential conversion probability.
+A high-performance, modular backend engineering solution designed to ingest, sanitize, deduplicate, and analyze multi-channel real estate leads. Built using **TypeScript** and **Node.js**, the application utilizes a structured **Controller-Service-Repository** pattern with robust Dependency Injection via **InversifyJS**.
 
-## Lead Data Collection & import
+---
 
-The candidate should implement an API to import customer data from the provided JSON file:
+## Core Features
 
-- JSON file (representing offline data from multiple sources)
-- Key lead data fields could include lead_id, name, contact, email, phone, property_type (rental or sale), budget, location, preferred_property_type (apartment, house, etc.), contact_date, and inquiry_notes.
+* **Smart Ingestion & Deduplication:** Cleanses, standardizes, and unifies incoming data streams by cross-referencing primary identifiers (Phone Numbers/Emails), consolidation histories, and historical logs into a single customer profile.
+* **Inquiry Aggregation:** Groups separate property inquiries (budgets, location updates, rentals vs. sales) chronologically under a unified profile array.
+* **Analytical Metric Pipeline:** Provides real-time transactional summary metrics for localized real estate markets, price bands, and user preferences.
+* **Enterprise-Grade Architecture:** Decoupled layout using explicit architectural separation layers fueled by Type-Safe inversion interfaces.
 
-### Lead Profiling & cleaning
+---
 
-- Validate and clean customer data (e.g., ensure email is valid, phone number format is standardized, age is within a reasonable range)
+##  Tech Stack & Architecture
 
-- Identify and manage duplicate records based on fields like email or phone number (where phone number is the unique parameter)
+* **Runtime Environment:** Node.js (v18+)
+* **Language Compilation:** TypeScript
+* **Application Framework:** Express.js
+* **Dependency Injection:** InversifyJS & `inversify-express-utils`
+* **Data Layout:** Local File Stream JSON Engine (Configured for transition to NoSQL/MongoDB environments)
 
-#### Validate and standardize data fields, such as
 
-- Valid phone numbers and emails
-- Standard budget format and preferred property type
-- Identify duplicate leads using phone number
+##  Quick Start Guide
 
-#### Profiling metrics should include
+1. Clone the Repository
+2. npm install
+3. npm run start:dev
 
-- Total number of leads
-- Unique location count
-- Average budget range per lead type (rental vs. sale) (🌟 Bonus Point)
-- Average inquiry rate (frequency of leads by timeframe) (🌟 Bonus Point)
 
-## API Endpoints
+API Endpoints Reference & Testing Workflow:
 
-#### POST /analyze: Import and analyze provided lead data JSON and store the analyzed data in a JSON file
+1: Execute Data Ingestion & Profiling-
+    Method: POST
+    URL: http://localhost:8000/api/leads/analyze
+    Headers: Content-Type: application/json
+    Body: None required 
+    Expected Response (201 Created):
 
-#### GET /lead/:leadPhoneNumber: Returns a detailed profile of a specific lead by phone number which should include all sale and rental lead data related to that phone number
-
-#### (🌟 Bonus Point) GET /leadSummary: Provides a summary of lead profiling metrics like total leads, unique locations, etc
+2: Fetch Aggregated Profile By Phone Number-
+    Method: GET
+    URL: http://localhost:8000/api/leads/phone/12345670001
+  
+3: ieve Analytical Dashboard Metrics-
+    Method: GET
+    URL: http://localhost:8000/api/leads/metrics
+  
